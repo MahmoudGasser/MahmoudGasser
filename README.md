@@ -26,8 +26,8 @@ Computer Science graduate from **Ain Shams University**, based in **Dubai**. Loo
 
 `📍 Giza, Egypt` • `📅 Jul 2024 – Sep 2024`
 
-* Contributed to planning core network cloud infrastructure to improve performance and operational efficiency.
-* Worked hands-on with **VMware ESXi** for enterprise virtualisation, and analysed virtualisation architectures and network optimisation strategies within telecom systems.
+- Contributed to planning core network cloud infrastructure to improve performance and operational efficiency.
+- Worked hands-on with **VMware ESXi** for enterprise virtualisation, and analysed virtualisation architectures and network optimisation strategies within telecom systems.
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" />
 
@@ -105,6 +105,21 @@ Computer Science graduate from **Ain Shams University**, based in **Dubai**. Loo
 
 ### 🏢 **ERP**
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" />
+
+## 📊 GitHub Stats & Most Used Languages
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MahmoudGasser&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mahmoud Gasser's GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudGasser&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=MahmoudGasser&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+
+</div>
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" />
 
