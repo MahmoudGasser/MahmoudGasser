@@ -112,8 +112,8 @@ Computer Science graduate from **Ain Shams University**, based in **Dubai**. Loo
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MahmoudGasser&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mahmoud Gasser's GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudGasser&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=MahmoudGasser&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mahmoud Gasser's GitHub Stats" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=MahmoudGasser&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
 <br />
 
