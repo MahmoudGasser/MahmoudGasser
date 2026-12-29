@@ -130,7 +130,6 @@ Computer Science graduate from **Ain Shams University**, based in **Dubai**. Loo
 | **ASP.NET Core** | Essam Abdelnabi | Backend web development, REST APIs, Entity Framework Core |
 | **Python** | Data with Baraa | Python programming, data handling & scripting |
 | **Database Management** | Data with Baraa | Relational design, advanced SQL |
-| **Natural Language Processing (NLP)** | Udemy | Text processing, transformers, NER |
 | **Natural Language Processing in Python** | Udemy (Maven Analytics) | Text preprocessing, sentiment analysis, topic modeling & NLP workflows |
 | **Computer Network Fundamentals** | Mahara-Tech | Topologies, LAN and WAN, OSI and TCP/IP models |
 | **Cloud Infrastructure and Virtualization** | Vodafone Egypt | Practical training with VMware ESXi |
